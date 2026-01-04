@@ -1,0 +1,2 @@
+lebron|123|student
+luka|12345|teacher
